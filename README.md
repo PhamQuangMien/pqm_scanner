@@ -9,7 +9,8 @@ không tài khoản, không backend, không tự động tải tài liệu lên 
 
 - Trang phát hành: <https://github.com/PhamQuangMien/pqm_scanner/releases>
 - Phiên bản mới nhất: xem trang Releases hoặc `update.json`.
-- Yêu cầu: Android 7.0+ (API 24) và Google Play Services cho ML Kit Document Scanner.
+- Yêu cầu: Android 7.0+ (API 24), Google Play Services cho ML Kit Document Scanner,
+  CPU ARM (`arm64-v8a` hoặc `armeabi-v7a`). Bản phát hành không hỗ trợ emulator x86.
 - SHA-256 và ghi chú phát hành: xem trong GitHub Release tương ứng hoặc
   [`update.json`](https://raw.githubusercontent.com/PhamQuangMien/pqm_scanner/main/update.json).
 
