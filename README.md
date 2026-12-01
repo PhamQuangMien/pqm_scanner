@@ -8,7 +8,7 @@ không tài khoản, không backend, không tự động tải tài liệu lên 
 **[Tải APK mới nhất](https://github.com/PhamQuangMien/pqm_scanner/releases/latest/download/PQMScanner-latest.apk)**
 
 - Trang phát hành: <https://github.com/PhamQuangMien/pqm_scanner/releases>
-- Phiên bản hiện tại: **1.0.0** (2026-12-01)
+- Phiên bản mới nhất: xem trang Releases hoặc `update.json`.
 - Yêu cầu: Android 7.0+ (API 24) và Google Play Services cho ML Kit Document Scanner.
 - SHA-256 và ghi chú phát hành: xem trong GitHub Release tương ứng hoặc
   [`update.json`](https://raw.githubusercontent.com/PhamQuangMien/pqm_scanner/main/update.json).
