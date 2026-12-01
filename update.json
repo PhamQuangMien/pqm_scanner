@@ -1,13 +1,14 @@
 {
     "android":  {
-                    "version":  "1.0.1",
-                    "build":  2,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.1/PQMScanner-1.0.1.apk",
-                    "sha256":  "4a73fb0aaae5717a36710efe1dd8a4ac1580ec452be7ac87e92b9ba36a466ab6"
+                    "version":  "1.0.2",
+                    "build":  3,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.2/PQMScanner-1.0.2.apk",
+                    "sha256":  "6b05962a79a00d0398f2a93ca70d8fae537e5ef12db584396e73d6a49c191ab7"
                 },
     "notes":  [
-                  "Giảm dung lượng APK khoảng 33%: bỏ thư viện CPU x86_64, giữ arm64-v8a và armeabi-v7a.",
-                  "Không thay đổi tính năng: quét native, PDF/OCR, công cụ PDF, backup mã hóa và khóa ứng dụng.",
-                  "Vẫn ký bằng cùng keystore; người dùng 1.0.0 có thể cập nhật trực tiếp, không mất dữ liệu."
+                  "Sửa kiểm tra cập nhật khi `raw.githubusercontent.com` bị chặn hoặc lỗi: tự đọc `update.json` qua GitHub Contents API (`api.github.com`).",
+                  "Giữ nguyên kích thước ARM-only ~69 MB và toàn bộ tính năng.",
+                  "Người dùng 1.0.0/1.0.1 cần cài 1.0.2 thủ công một lần; các bản sau tự cập nhật bình thường.",
+                  "Cùng keystore, không mất dữ liệu khi cài đè."
               ]
 }
