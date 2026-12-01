@@ -1,0 +1,37 @@
+# PQM Scanner
+
+Máy quét tài liệu cá nhân cho Android. Tài liệu được lưu hoàn toàn trên thiết bị:
+không tài khoản, không backend, không tự động tải tài liệu lên mạng.
+
+## Tải ứng dụng
+
+**[Tải APK mới nhất](https://github.com/PhamQuangMien/pqm_scanner/releases/latest/download/PQMScanner-latest.apk)**
+
+- Trang phát hành: <https://github.com/PhamQuangMien/pqm_scanner/releases>
+- Phiên bản hiện tại: **1.0.0** (2026-12-01)
+- Yêu cầu: Android 7.0+ (API 24) và Google Play Services cho ML Kit Document Scanner.
+- SHA-256 và ghi chú phát hành: xem trong GitHub Release tương ứng hoặc
+  [`update.json`](https://raw.githubusercontent.com/PhamQuangMien/pqm_scanner/main/update.json).
+
+## Tính năng
+
+- Quét bằng ML Kit Document Scanner native; tự crop, xoay, bộ lọc ảnh.
+- Lưu nhanh PDF A4/auto/Letter, JPEG nhúng trực tiếp, PDF tìm kiếm được.
+- OCR tiếng Việt trên thiết bị, trích số ký hiệu/ngày/trích yếu có xác nhận.
+- Quản lý thư mục, tìm kiếm, thùng rác; công cụ ghép/tách/xóa/sắp xếp/nén/mật
+  khẩu PDF.
+- Sao lưu mã hóa AES-256-GCM + Argon2id; khóa ứng dụng PIN/sinh trắc học.
+- Không telemetry, không quảng cáo, không tự tải tài liệu lên máy chủ.
+
+## Cập nhật
+
+Ứng dụng kiểm tra GitHub Releases tối đa 24 giờ/lần (hoặc kiểm tra thủ công trong
+Cài đặt). Bản cập nhật được xác minh SHA-256, package ID và chứng chỉ ký trước khi
+mở system installer; ứng dụng không tự cài im lặng.
+
+## Quyền riêng tư
+
+- Dữ liệu nằm trong vùng riêng của ứng dụng; `allowBackup=false`.
+- Không yêu cầu quyền đọc/ghi bộ nhớ hay camera; file đi qua Storage Access
+  Framework, scanner do Google Play Services xử lý.
+- Kết nối mạng chỉ dùng để kiểm tra/tải bản cập nhật từ GitHub.

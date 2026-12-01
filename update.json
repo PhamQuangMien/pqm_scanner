@@ -1,0 +1,16 @@
+{
+    "android":  {
+                    "version":  "1.0.0",
+                    "build":  1,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.0/PQMScanner-1.0.0.apk",
+                    "sha256":  "e8018d65686061456a4b7cc315f5d70948156f483ceb242ab7852c50e327a69e"
+                },
+    "notes":  [
+                  "Quét bằng ML Kit Document Scanner native; ảnh gốc và preview 1600 px.",
+                  "Lưu nhanh PDF A4, ảnh JPEG nhúng trực tiếp; OCR tiếng Việt và PDF tìm kiếm được.",
+                  "Quản lý thư mục, thùng rác, công cụ ghép/tách/nén/mật khẩu PDF.",
+                  "Sao lưu mã hóa AES-256-GCM + Argon2id; khóa ứng dụng PIN/sinh trắc học.",
+                  "Không tài khoản, không backend, không telemetry, không tự tải tài liệu lên mạng.",
+                  "Kiểm tra cập nhật qua GitHub Releases với SHA-256 và chữ ký APK."
+              ]
+}
