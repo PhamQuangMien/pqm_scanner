@@ -12,7 +12,7 @@ không tài khoản, không backend, không tự động tải tài liệu lên 
 - Yêu cầu: Android 7.0+ (API 24), Google Play Services cho ML Kit Document Scanner,
   CPU ARM (`arm64-v8a` hoặc `armeabi-v7a`). Bản phát hành không hỗ trợ emulator x86.
 - SHA-256 và ghi chú phát hành: xem trong GitHub Release tương ứng hoặc
-  [`update.json`](https://raw.githubusercontent.com/PhamQuangMien/pqm_scanner/main/update.json).
+  [`update.json`](https://github.com/PhamQuangMien/pqm_scanner/blob/main/update.json).
 
 ## Tính năng
 
@@ -29,6 +29,10 @@ không tài khoản, không backend, không tự động tải tài liệu lên 
 Ứng dụng kiểm tra GitHub Releases tối đa 24 giờ/lần (hoặc kiểm tra thủ công trong
 Cài đặt). Bản cập nhật được xác minh SHA-256, package ID và chứng chỉ ký trước khi
 mở system installer; ứng dụng không tự cài im lặng.
+
+Nếu bản cũ báo **“GitHub API không cung cấp versionCode/SHA-256”**, hãy tải APK
+mới nhất ở trên và cài thủ công một lần. Từ bản 1.0.2, ứng dụng tự đọc manifest
+qua GitHub API khi `raw.githubusercontent.com` bị chặn; các bản sau tự cập nhật.
 
 ## Quyền riêng tư
 
