@@ -16,7 +16,8 @@ không tài khoản, không backend, không tự động tải tài liệu lên 
 
 ## Tính năng
 
-- Quét bằng ML Kit Document Scanner native; tự crop, xoay, bộ lọc ảnh.
+- Quét bằng camera trong ứng dụng; chụp thủ công nhiều trang, thumbnail, xoay và
+  bộ lọc ảnh.
 - Lưu nhanh PDF A4/auto/Letter, JPEG nhúng trực tiếp, PDF tìm kiếm được.
 - OCR tiếng Việt trên thiết bị, trích số ký hiệu/ngày/trích yếu có xác nhận.
 - Quản lý thư mục, tìm kiếm, thùng rác; công cụ ghép/tách/xóa/sắp xếp/nén/mật
@@ -37,6 +38,7 @@ qua GitHub API khi `raw.githubusercontent.com` bị chặn; các bản sau tự 
 ## Quyền riêng tư
 
 - Dữ liệu nằm trong vùng riêng của ứng dụng; `allowBackup=false`.
-- Không yêu cầu quyền đọc/ghi bộ nhớ hay camera; file đi qua Storage Access
-  Framework, scanner do Google Play Services xử lý.
+- Ứng dụng xin quyền camera để mở màn hình quét; ảnh được xử lý và lưu trên thiết
+  bị. Tệp nhập đi qua Storage Access Framework; không yêu cầu quyền đọc/ghi toàn
+  bộ bộ nhớ.
 - Kết nối mạng chỉ dùng để kiểm tra/tải bản cập nhật từ GitHub.
