@@ -1,14 +1,15 @@
 {
     "android":  {
-                    "version":  "1.0.2",
-                    "build":  3,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.2/PQMScanner-1.0.2.apk",
-                    "sha256":  "6b05962a79a00d0398f2a93ca70d8fae537e5ef12db584396e73d6a49c191ab7"
+                    "version":  "1.0.3",
+                    "build":  4,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.3/PQMScanner-1.0.3.apk",
+                    "sha256":  "bfb48e39e8863260ac2903950cb88db4d339e6fbbf6848bdbcfc0153643ea568"
                 },
     "notes":  [
-                  "Sửa kiểm tra cập nhật khi `raw.githubusercontent.com` bị chặn hoặc lỗi: tự đọc `update.json` qua GitHub Contents API (`api.github.com`).",
-                  "Giữ nguyên kích thước ARM-only ~69 MB và toàn bộ tính năng.",
-                  "Người dùng 1.0.0/1.0.1 cần cài 1.0.2 thủ công một lần; các bản sau tự cập nhật bình thường.",
-                  "Cùng keystore, không mất dữ liệu khi cài đè."
+                  "Sắp xếp lại Cài đặt: Giao diện, Cập nhật, Quét \u0026 lưu trữ, Dữ liệu \u0026 dung lượng, Bảo mật \u0026 dữ liệu, Giới thiệu.",
+                  "Chụp liên tục nhiều trang: sau mỗi lần máy quét trả về một trang, ứng dụng tự mở lại máy quét cho trang kế tiếp; huỷ hoặc đóng máy quét để dừng và quay lại chỉnh sửa.",
+                  "Nút “Quét tiếp” toàn chiều rộng trong màn hình chỉnh sửa; thêm “Nhập ảnh từ thiết bị”; tự chọn và cuộn tới trang mới nhất.",
+                  "Màn hình Cập nhật: gom “Cập nhật” và “Kiểm tra cập nhật” thành hai nút song song; “Cập nhật” tự tải, xác minh SHA-256/chữ ký rồi hỏi mở trình cài đặt; bỏ thẻ “An toàn cập nhật”.",
+                  "Giữ nguyên keystore và dữ liệu khi cài đè."
               ]
 }
