@@ -1,15 +1,16 @@
 {
     "android":  {
-                    "version":  "1.0.7",
-                    "build":  8,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.7/PQMScanner-1.0.7.apk",
-                    "sha256":  "0554d1458b25001ae791c2002ec8ca70cfbb2523085759d9f4dddf91a05ed712"
+                    "version":  "1.0.8",
+                    "build":  9,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.8/PQMScanner-1.0.8.apk",
+                    "sha256":  "3fe7487eb513fcb12c84e4067166eaea225c02a2d90f1fea2a0f39e78bd51cee"
                 },
     "notes":  [
-                  "Bỏ camera quét trong app; khôi phục máy quét Google (ML Kit) để tự nhận diện mép, cắt phối cảnh và tăng độ rõ.",
-                  "Giữ giao diện phiên quét của 1.0.6: vùng xem trước, dải thumbnail, nút Ảnh / nút quét / Kết thúc.",
-                  "Quét xong một trang, máy quét tự mở lại cho trang kế tiếp; dừng khi hủy hoặc khi quét nhiều trang trong một lần.",
-                  "Bỏ OpenCV và plugin camera để giảm dung lượng APK.",
+                  "Xây dựng lại luồng quét theo mô hình đơn giản của 1.0.0: bấm Quét mở thẳng máy quét Google; quét xong vào Chỉnh sửa.",
+                  "Bỏ màn hình phiên quét trung gian, vòng tự mở lại và các lớp UI phụ.",
+                  "Giảm thumbnail từ 1600 px xuống 480 px để chuẩn bị trang nhanh hơn.",
+                  "Bỏ mã warp/crop thủ công còn sót lại.",
+                  "Quét nhiều trang bằng nút + trong máy quét Google; \"Quét tiếp\" trong Chỉnh sửa vẫn hoạt động.",
                   "Giữ nguyên keystore và dữ liệu khi cài đè."
               ]
 }
