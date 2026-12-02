@@ -1,16 +1,15 @@
 {
     "android":  {
-                    "version":  "1.0.8",
-                    "build":  9,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.8/PQMScanner-1.0.8.apk",
-                    "sha256":  "3fe7487eb513fcb12c84e4067166eaea225c02a2d90f1fea2a0f39e78bd51cee"
+                    "version":  "1.0.9",
+                    "build":  10,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.9/PQMScanner-1.0.9.apk",
+                    "sha256":  "eb5d85f82f61c475a4a132cc9b3ef7cf1d29a82ada5d39931ba0a63f9cb3e2eb"
                 },
     "notes":  [
-                  "Xây dựng lại luồng quét theo mô hình đơn giản của 1.0.0: bấm Quét mở thẳng máy quét Google; quét xong vào Chỉnh sửa.",
-                  "Bỏ màn hình phiên quét trung gian, vòng tự mở lại và các lớp UI phụ.",
-                  "Giảm thumbnail từ 1600 px xuống 480 px để chuẩn bị trang nhanh hơn.",
-                  "Bỏ mã warp/crop thủ công còn sót lại.",
-                  "Quét nhiều trang bằng nút + trong máy quét Google; \"Quét tiếp\" trong Chỉnh sửa vẫn hoạt động.",
-                  "Giữ nguyên keystore và dữ liệu khi cài đè."
+                  "Thêm ô \"+ Thêm\" ở cuối dải thumbnail trong màn hình Chỉnh sửa để quét thêm trang.",
+                  "Đổi \"Quét tiếp\" thành nút chính nổi bật \"Quét thêm trang\" có dấu +.",
+                  "Cập nhật hướng dẫn: trong máy quét Google, bấm + để thêm trang; tắt Auto capture nếu muốn tự bấm chụp.",
+                  "ML Kit không có API đặt chế độ chụp thủ công mặc định; Auto capture do giao diện Google điều khiển.",
+                  "Giữ nguyên luồng quét nhanh của 1.0.8 và dữ liệu khi cài đè."
               ]
 }
