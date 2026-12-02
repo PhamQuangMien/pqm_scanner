@@ -1,14 +1,15 @@
 {
     "android":  {
-                    "version":  "1.0.6",
-                    "build":  7,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.6/PQMScanner-1.0.6.apk",
-                    "sha256":  "a5635c3d0f2a21d5bed15a49e3468f654c829923b7eaf4ee86143dfc4ff37aad"
+                    "version":  "1.0.7",
+                    "build":  8,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.7/PQMScanner-1.0.7.apk",
+                    "sha256":  "0554d1458b25001ae791c2002ec8ca70cfbb2523085759d9f4dddf91a05ed712"
                 },
     "notes":  [
-                  "Cải thiện nhận diện mép giấy: thử nhiều ngưỡng Canny, cân bằng sáng và 6 mức xấp xỉ đa giác; xử lý cả mép giấy hơi cong.",
-                  "Nếu không tự nhận diện được 4 góc, ứng dụng mở màn hình Chỉnh 4 góc giấy để kéo tay và cắt phối cảnh, không còn âm thầm dùng ảnh chụp gốc.",
-                  "Thêm log chẩn đoán OpenCV/nhận diện mép để kiểm tra trên thiết bị thật.",
-                  "Giữ nguyên quy trình chụp nhiều trang, thumbnail và nút Kết thúc."
+                  "Bỏ camera quét trong app; khôi phục máy quét Google (ML Kit) để tự nhận diện mép, cắt phối cảnh và tăng độ rõ.",
+                  "Giữ giao diện phiên quét của 1.0.6: vùng xem trước, dải thumbnail, nút Ảnh / nút quét / Kết thúc.",
+                  "Quét xong một trang, máy quét tự mở lại cho trang kế tiếp; dừng khi hủy hoặc khi quét nhiều trang trong một lần.",
+                  "Bỏ OpenCV và plugin camera để giảm dung lượng APK.",
+                  "Giữ nguyên keystore và dữ liệu khi cài đè."
               ]
 }
