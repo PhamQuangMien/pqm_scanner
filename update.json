@@ -1,16 +1,17 @@
 {
     "android":  {
-                    "version":  "1.0.4",
-                    "build":  5,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.4/PQMScanner-1.0.4.apk",
-                    "sha256":  "06aeea6980d2bc20aa4fcd6f74c342af4d1db8892bf9956b4749bad89d290f94"
+                    "version":  "1.0.5",
+                    "build":  6,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.5/PQMScanner-1.0.5.apk",
+                    "sha256":  "6ab4cc5edd8a9c4f9c070172b2829143e693aafe88020b6a163c8f0b1a6b9b59"
                 },
     "notes":  [
-                  "Màn hình camera quét mới trong ứng dụng: khung camera lớn, thumbnail các trang đã chụp, nút chụp thủ công ở giữa và nút “Kết thúc” bên cạnh.",
-                  "Chụp thủ công nhiều trang liên tiếp; không tự động chụp; chỉ chuyển sang chỉnh sửa khi bấm “Kết thúc”.",
-                  "Giữ chỗ dải thumbnail khi chưa có trang để camera không đổi kích thước.",
-                  "Logo ứng dụng mới (icon launcher và splash).",
-                  "Ứng dụng yêu cầu quyền camera cho màn hình quét; ảnh được xử lý và lưu trên thiết bị.",
+                  "Khôi phục chức năng quét tài liệu trên màn hình camera trong app: tự nhận diện 4 góc giấy bằng OpenCV, cắt phối cảnh và áp bộ lọc Tự động sau khi chụp.",
+                  "Nếu thiết bị không load được OpenCV hoặc không nhận diện được mép giấy, ứng dụng dùng ảnh gốc và vẫn áp bộ lọc Tự động; không làm mất trang đã chụp.",
+                  "Giữ giao diện camera trong app: chụp thủ công nhiều trang, thumbnail, nút Kết thúc.",
+                  "OpenCV 4.14.0 chỉ dùng cho nhận diện mép; thư viện ARM64 đã kiểm tra căn chỉnh 16 KB page size, ARMv7 dùng 4 KB.",
+                  "Ứng dụng yêu cầu quyền camera cho màn hình quét; ảnh xử lý và lưu trên thiết bị.",
+                  "Dung lượng APK tăng do thư viện OpenCV (khoảng 43 MB native cho arm64 + armv7).",
                   "Giữ nguyên keystore và dữ liệu khi cài đè."
               ]
 }
