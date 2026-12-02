@@ -6,8 +6,8 @@
                     "sha256":  "a5635c3d0f2a21d5bed15a49e3468f654c829923b7eaf4ee86143dfc4ff37aad"
                 },
     "notes":  [
-                  "Cải thiện nhận diện mép giấy: thử nhiều ngưỡng Canny, cân bằng sáng và nhiều",
-                  "Nếu không tự nhận diện được 4 góc, ứng dụng mở màn hình **Chỉnh 4 góc giấy** để",
+                  "Cải thiện nhận diện mép giấy: thử nhiều ngưỡng Canny, cân bằng sáng và 6 mức xấp xỉ đa giác; xử lý cả mép giấy hơi cong.",
+                  "Nếu không tự nhận diện được 4 góc, ứng dụng mở màn hình Chỉnh 4 góc giấy để kéo tay và cắt phối cảnh, không còn âm thầm dùng ảnh chụp gốc.",
                   "Thêm log chẩn đoán OpenCV/nhận diện mép để kiểm tra trên thiết bị thật.",
                   "Giữ nguyên quy trình chụp nhiều trang, thumbnail và nút Kết thúc."
               ]
