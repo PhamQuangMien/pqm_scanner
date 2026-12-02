@@ -1,15 +1,16 @@
 {
     "android":  {
-                    "version":  "1.0.3",
-                    "build":  4,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.3/PQMScanner-1.0.3.apk",
-                    "sha256":  "bfb48e39e8863260ac2903950cb88db4d339e6fbbf6848bdbcfc0153643ea568"
+                    "version":  "1.0.4",
+                    "build":  5,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.4/PQMScanner-1.0.4.apk",
+                    "sha256":  "94ad23eba0e2f3a8ea391da24df8c689dd3f29eee57f65cc5425d0575f9a285e"
                 },
     "notes":  [
-                  "Sắp xếp lại Cài đặt: Giao diện, Cập nhật, Quét \u0026 lưu trữ, Dữ liệu \u0026 dung lượng, Bảo mật \u0026 dữ liệu, Giới thiệu.",
-                  "Chụp liên tục nhiều trang: sau mỗi lần máy quét trả về một trang, ứng dụng tự mở lại máy quét cho trang kế tiếp; huỷ hoặc đóng máy quét để dừng và quay lại chỉnh sửa.",
-                  "Nút “Quét tiếp” toàn chiều rộng trong màn hình chỉnh sửa; thêm “Nhập ảnh từ thiết bị”; tự chọn và cuộn tới trang mới nhất.",
-                  "Màn hình Cập nhật: gom “Cập nhật” và “Kiểm tra cập nhật” thành hai nút song song; “Cập nhật” tự tải, xác minh SHA-256/chữ ký rồi hỏi mở trình cài đặt; bỏ thẻ “An toàn cập nhật”.",
+                  "Màn hình camera quét mới trong ứng dụng: khung camera lớn, thumbnail các trang đã chụp, nút chụp thủ công ở giữa và nút “Kết thúc” bên cạnh.",
+                  "Chụp thủ công nhiều trang liên tiếp; không tự động chụp; chỉ chuyển sang chỉnh sửa khi bấm “Kết thúc”.",
+                  "Giữ chỗ dải thumbnail khi chưa có trang để camera không đổi kích thước.",
+                  "Logo ứng dụng mới (icon launcher và splash).",
+                  "Ứng dụng yêu cầu quyền camera cho màn hình quét; ảnh được xử lý và lưu trên thiết bị.",
                   "Giữ nguyên keystore và dữ liệu khi cài đè."
               ]
 }
