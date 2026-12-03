@@ -1,15 +1,19 @@
 {
     "android":  {
-                    "version":  "1.0.9",
-                    "build":  10,
-                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v1.0.9/PQMScanner-1.0.9.apk",
-                    "sha256":  "eb5d85f82f61c475a4a132cc9b3ef7cf1d29a82ada5d39931ba0a63f9cb3e2eb"
+                    "version":  "2.0.0",
+                    "build":  11,
+                    "url":  "https://github.com/PhamQuangMien/pqm_scanner/releases/download/v2.0.0/PQMScanner-2.0.0.apk",
+                    "sha256":  "84c09ed529a559bdeffd5ab12ad5c44d620ce715fe1beb794fa9ed109ee2496f"
                 },
     "notes":  [
-                  "Thêm ô \"+ Thêm\" ở cuối dải thumbnail trong màn hình Chỉnh sửa để quét thêm trang.",
-                  "Đổi \"Quét tiếp\" thành nút chính nổi bật \"Quét thêm trang\" có dấu +.",
-                  "Cập nhật hướng dẫn: trong máy quét Google, bấm + để thêm trang; tắt Auto capture nếu muốn tự bấm chụp.",
-                  "ML Kit không có API đặt chế độ chụp thủ công mặc định; Auto capture do giao diện Google điều khiển.",
-                  "Giữ nguyên luồng quét nhanh của 1.0.8 và dữ liệu khi cài đè."
+                  "Preview chỉnh sửa 1600–2048 px thay cho thumbnail 480 px; thumbnail chỉ dùng cho danh sách.",
+                  "Engine ảnh native mới: Tự động, Màu đẹp, Văn bản, Trắng đen, Xám, Hóa đơn, Sách, Thẻ/CCCD, Tùy chỉnh; khử bóng, làm trắng nền, giữ dấu đỏ và chữ ký.",
+                  "Cắt 4 góc, zoom/pan, xem ảnh gốc/sau xử lý, kiểm tra chất lượng ảnh.",
+                  "Giữ Quick Scanner Google ML Kit; thêm Smart Scanner CameraX (beta, chọn trong Cài đặt → Quét \u0026 lưu trữ).",
+                  "OCR thêm loại văn bản, người ký, chức vụ; giữ bản OCR gốc khi người dùng sửa.",
+                  "Nén PDF thật (downsample/JPEG ảnh trong PDF), giữ file gốc nếu không giảm; thêm 400 DPI và ảnh gốc.",
+                  "Thư viện phân trang, PDF viewer prefetch, thanh điều hướng 5 mục với nút Quét ở giữa.",
+                  "Giữ nguyên applicationId com.pqm.scanner, chữ ký, dữ liệu và cơ chế cập nhật qua GitHub Releases.",
+                  "Lưu ý: bản Release Candidate chưa nghiệm thu trên thiết bị thật; hãy sao lưu dữ liệu trước khi nâng cấp."
               ]
 }
